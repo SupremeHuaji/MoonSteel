@@ -1,0 +1,9 @@
+{
+  "name": "SupremeHuaji/MoonSteel",
+  "version": "0.1.0",
+  "readme": "README.mbt.md",
+  "repository": "",
+  "license": "Apache-2.0",
+  "keywords": ["civil engineering", "structural design", "steel structures", "utils", "engineering tools"],
+  "description": "A toolkit for civil engineering and steel structure design."
+}

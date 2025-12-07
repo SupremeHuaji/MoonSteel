@@ -1,0 +1,278 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "username/MoonSteel"
+
+// Values
+pub const ALPHA_STEEL : Double = 1.2e-5
+
+pub const BOLT_EDGE_MIN : Double = 1.5
+
+pub const BOLT_SPACING_MIN : Double = 3.0
+
+pub const B_T_LIMIT_FLANGE : Double = 13.0
+
+pub const C_STEEL : Double = 600.0
+
+pub const DEG_TO_RAD : Double = 0.017453292519943295
+
+pub const EPSILON : Double = 1.0e-10
+
+pub const E_STEEL : Double = 206.0
+
+pub const FCB_46 : Double = 305.0
+
+pub const FCB_88 : Double = 470.0
+
+pub const FCW_Q235 : Double = 215.0
+
+pub const FCW_Q345 : Double = 310.0
+
+pub const FFW_Q235 : Double = 160.0
+
+pub const FFW_Q345 : Double = 200.0
+
+pub const FTB_46 : Double = 170.0
+
+pub const FTB_88 : Double = 400.0
+
+pub const FTW_Q235 : Double = 215.0
+
+pub const FTW_Q345 : Double = 310.0
+
+pub const FVB_46 : Double = 140.0
+
+pub const FVB_88 : Double = 250.0
+
+pub const FVW_Q235 : Double = 125.0
+
+pub const FVW_Q345 : Double = 180.0
+
+pub const FV_Q235 : Double = 125.0
+
+pub const FV_Q345 : Double = 180.0
+
+pub const FV_Q390 : Double = 205.0
+
+pub const FV_Q420 : Double = 220.0
+
+pub const F_Q235 : Double = 215.0
+
+pub const F_Q345 : Double = 310.0
+
+pub const F_Q390 : Double = 350.0
+
+pub const F_Q420 : Double = 380.0
+
+pub const GAMMA_0 : Double = 1.0
+
+pub const GAMMA_F : Double = 1.0
+
+pub const GAMMA_G : Double = 1.2
+
+pub const GAMMA_Q : Double = 1.4
+
+pub const GAMMA_STEEL : Double = 78.5
+
+pub const GPA_TO_PA : Double = 1000000000.0
+
+pub const G_STEEL : Double = 79.0
+
+pub const H_T_LIMIT_WEB : Double = 80.0
+
+pub const KN_TO_N : Double = 1000.0
+
+pub const LAMBDA_C : Double = 93.9
+
+pub const LAMBDA_STEEL : Double = 45.0
+
+pub const MM_TO_M : Double = 0.001
+
+pub const MPA_TO_PA : Double = 1000000.0
+
+pub const M_TO_MM : Double = 1000.0
+
+pub const NU_STEEL : Double = 0.3
+
+pub const N_BASE : Double = 2.0e6
+
+pub const PI : Double = 3.141592653589793
+
+pub const RAD_TO_DEG : Double = 57.29577951308232
+
+pub const RHO_STEEL : Double = 7850.0
+
+pub const T_CRITICAL : Double = 540.0
+
+pub const T_MAX_WELD : Double = 100.0
+
+pub const T_MIN : Double = 4.0
+
+pub fn abs(Double) -> Double
+
+pub fn approx_equal(Double, Double, Double) -> Bool
+
+pub fn atan2(Double, Double) -> Double
+
+pub fn axial_compression_capacity(Double, Double, Double) -> Double
+
+pub fn axial_compression_stability(Double, Double, Double, Double) -> Double
+
+pub fn axial_compression_stability_check(Double, Double, Double, Double) -> Bool
+
+pub fn axial_compression_strength(Double, Double, Double) -> Double
+
+pub fn axial_tension_check(Double, Double, Double) -> Bool
+
+pub fn axial_tension_strength(Double, Double, Double) -> Double
+
+pub fn beam_column_in_plane_stability(Double, Double, Double, Double, Double, Double, Double) -> Double
+
+pub fn beam_column_in_plane_stability_check(Double, Double, Double, Double, Double, Double, Double) -> Bool
+
+pub fn beam_column_out_plane_stability(Double, Double, Double, Double, Double, Double, Double) -> Double
+
+pub fn beam_column_out_plane_stability_check(Double, Double, Double, Double, Double, Double, Double) -> Bool
+
+pub fn beam_column_strength(Double, Double, Double, Double, Double) -> Double
+
+pub fn beam_column_strength_check(Double, Double, Double, Double, Double) -> Bool
+
+pub fn bending_overall_stability(Double, Double, Double, Double) -> Double
+
+pub fn bending_overall_stability_check(Double, Double, Double, Double) -> Bool
+
+pub fn bending_stress(Double, Double, Double) -> Double
+
+pub fn bending_stress_check(Double, Double, Double) -> Bool
+
+pub fn bolt_bearing_capacity(Double, Double, Double) -> Double
+
+pub fn bolt_connection_capacity(Double, Double) -> Double
+
+pub fn bolt_edge_distance_check(Double, Double, Double) -> Bool
+
+pub fn bolt_shear_capacity(Int, Double, Double) -> Double
+
+pub fn bolt_spacing_check(Double, Double, Double) -> Bool
+
+pub fn bolt_tension_capacity(Double, Double) -> Double
+
+pub fn butt_weld_shear(Double, Double, Double, Double) -> Double
+
+pub fn butt_weld_shear_check(Double, Double, Double, Double) -> Bool
+
+pub fn butt_weld_tension(Double, Double, Double, Double) -> Double
+
+pub fn butt_weld_tension_check(Double, Double, Double, Double) -> Bool
+
+pub fn circle_area(Double) -> Double
+
+pub fn circle_inertia(Double) -> Double
+
+pub fn circle_section_modulus(Double) -> Double
+
+pub fn clamp(Double, Double, Double) -> Double
+
+pub fn cos(Double) -> Double
+
+pub fn cube(Double) -> Double
+
+pub fn deflection_check(Double, Double) -> Bool
+
+pub fn deg_to_rad(Double) -> Double
+
+pub fn effective_width(Double, Double) -> Double
+
+pub fn effective_width_coefficient(Double, Double) -> Double
+
+pub fn equivalent_slenderness_ratio(Double, Double) -> Double
+
+pub fn fatigue_allowable_stress_amplitude(Double, Double, Double) -> Double
+
+pub fn fatigue_strength_check(Double, Double) -> Bool
+
+pub fn fillet_weld_effective_length(Double, Double) -> Double
+
+pub fn fillet_weld_effective_thickness(Double) -> Double
+
+pub fn fillet_weld_strength(Double, Double, Double) -> Double
+
+pub fn fillet_weld_strength_check(Double, Double, Double) -> Bool
+
+pub fn fire_protection_thickness(Double, Double) -> Double
+
+pub fn fire_resistance_check(Double, Double) -> Bool
+
+pub fn hsb_friction_shear_capacity(Int, Double, Double) -> Double
+
+pub fn hsb_preload(Double, Double) -> Double
+
+pub fn i_section_area(Double, Double, Double, Double) -> Double
+
+pub fn i_section_inertia_x(Double, Double, Double, Double) -> Double
+
+pub fn i_section_modulus(Double, Double) -> Double
+
+pub fn load_combination_basic(Double, Double, Double, Double) -> Double
+
+pub fn load_combination_standard(Double, Double) -> Double
+
+pub fn local_stability_check(Double, Double) -> Bool
+
+pub fn local_stability_flange(Double, Double) -> Bool
+
+pub fn local_stability_web(Double, Double) -> Bool
+
+pub fn max(Double, Double) -> Double
+
+pub fn min(Double, Double) -> Double
+
+pub fn min_thickness_check(Double, Double) -> Bool
+
+pub fn overall_stability_coefficient_beam(Double, Double) -> Double
+
+pub fn plastic_development_coefficient(String) -> Double
+
+pub fn pow4(Double) -> Double
+
+pub fn rad_to_deg(Double) -> Double
+
+pub fn radius_of_gyration(Double, Double) -> Double
+
+pub fn rect_area(Double, Double) -> Double
+
+pub fn rect_inertia(Double, Double) -> Double
+
+pub fn rect_section_modulus(Double, Double) -> Double
+
+pub fn safe_div(Double, Double, Double) -> Double
+
+pub fn section_classification(Double, Double, Double) -> String
+
+pub fn shear_stress_beam(Double, Double, Double, Double, Double) -> Double
+
+pub fn shear_stress_beam_check(Double, Double, Double, Double, Double) -> Bool
+
+pub fn sin(Double) -> Double
+
+pub fn slenderness_ratio(Double, Double) -> Double
+
+pub fn square(Double) -> Double
+
+pub fn stability_coefficient_approx(Double) -> Double
+
+pub fn steel_temperature(Double, Double, Double, Double, Double) -> Double
+
+pub fn stiffener_required(Double, Double) -> Bool
+
+pub fn stress_amplitude(Double, Double) -> Double
+
+pub fn tan(Double) -> Double
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits
+
